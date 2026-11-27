@@ -82,10 +82,3 @@ files here and upload the pack again.
 
 Emoji, title, author and cover are set in Signal, not here: this app only produces
 the sticker files themselves.
-
-## Test corpus
-
-`examples/webp/` (40 still WebP stickers) and `examples/webm/` (24 animated WebM
-stickers) are read-only fixtures that live in this checkout but are not committed.
-Every conversion path round-trips both corpora in the test suite, which also
-asserts the size, dimension and duration limits.
